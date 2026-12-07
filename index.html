@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spandana N · Software Developer</title>
+  <meta name="description" content="Spandana N, software developer working on Go, observability and developer tooling.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="#home" class="logo" aria-label="Home">
+      <span class="logo-mark">S</span>
+      <span class="logo-name">Spandana</span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#home" data-link="home">Home</a>
+      <a href="#about" data-link="about">About</a>
+      <a href="#experience" data-link="experience">Experience</a>
+      <a href="#work" data-link="work">Work</a>
+      <a href="#contact" data-link="contact">Contact</a>
+    </nav>
+
+    <div class="social">
+      <a href="mailto:nspandana10@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </a>
+      <!-- Add GitHub / LinkedIn here once you have the links:
+      <a href="https://github.com/USERNAME" aria-label="GitHub">GH</a>
+      <a href="https://linkedin.com/in/USERNAME" aria-label="LinkedIn">in</a>
+      -->
+    </div>
+  </aside>
+
+  <main class="stage">
+
+    <!-- HOME -->
+    <section class="view" id="home" data-view="home">
+      <div class="home-inner">
+        <p class="eyebrow mono">// hello, world</p>
+        <h1 class="headline" data-split>Hi,<br>I'm Spandana,<br>software developer.</h1>
+        <p class="lede">Go services, observability tooling and the UIs that make telemetry easy to read.</p>
+        <a href="#work" class="btn">See my work</a>
+      </div>
+      <span class="scroll-hint mono">scroll</span>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="view" id="about" data-view="about">
+      <div class="split">
+        <div class="split-text">
+          <h2 class="title" data-split>About me</h2>
+          <p>I'm a software developer at <strong>VuNet Systems</strong>, working on observability: making sure telemetry is captured correctly, found automatically and easy to explore.</p>
+          <p>Most of my work is in <strong>Go</strong>. I've built CI pipelines that check whether instrumentation traces a 14-service system correctly, added new database support to an auto-discovery agent, and built a React panel that syncs a session replay with a timeline of what the user did.</p>
+          <p>I like problems where the answer has to be proven, not assumed: a parity test, a trace diff, a bug traced to its real cause.</p>
+          <a href="#contact" class="link">Let's talk &rarr;</a>
+        </div>
+        <div class="split-visual">
+          <div class="cloud" id="cloud" aria-label="Technologies I work with"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="view" id="experience" data-view="experience">
+      <div class="split">
+        <div class="split-text">
+          <h2 class="title" data-split>Experience &amp; education</h2>
+          <p>I work across the stack of an observability platform: backend services and agents in Go, CI and test automation, and React panels for exploring the data.</p>
+        </div>
+        <div class="split-visual">
+          <ol class="timeline">
+            <li>
+              <span class="when mono">Mar 2026 – Present</span>
+              <h3>Software Developer</h3>
+              <p class="where">VuNet Systems</p>
+              <p>Go compile-time instrumentation and its validation pipeline, auto-discovery support for new technologies, and session replay tooling for browser RUM.</p>
+            </li>
+            <li>
+              <span class="when mono">2022 – 2026</span>
+              <h3>B.E. Computer Science and Engineering</h3>
+              <p class="where">Sir M. Visvesvaraya Institute of Technology</p>
+            </li>
+          </ol>
+
+          <div class="skills">
+            <div><h4 class="mono">languages</h4><p>Go · TypeScript · JavaScript · Python · Bash · Starlark</p></div>
+            <div><h4 class="mono">observability</h4><p>OpenTelemetry · ClickHouse · Kafka · Grafana · rrweb</p></div>
+            <div><h4 class="mono">frontend</h4><p>React · Grafana panel plugins · Jest · Playwright</p></div>
+            <div><h4 class="mono">delivery</h4><p>GitHub Actions · Linux · Docker</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="view" id="work" data-view="work">
+      <div class="work-wrap">
+        <div class="work-intro">
+          <h2 class="title" data-split>Work</h2>
+          <p>Three projects from my work on observability. Scroll inside the cards, swipe, or use the arrows to roll through them. Open one for the full story.</p>
+          <div class="deck-controls">
+            <button type="button" class="deck-btn" data-dir="-1" aria-label="Previous project">&larr;</button>
+            <span class="deck-count mono" aria-live="polite">01 / 03</span>
+            <button type="button" class="deck-btn" data-dir="1" aria-label="Next project">&rarr;</button>
+          </div>
+        </div>
+        <div class="deck" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Projects">
+        <a class="card" href="#work-instrumentation">
+          <span class="num mono">01</span>
+          <h3>Validation pipeline for Go compile-time instrumentation</h3>
+          <p>A CI pipeline that proves OpenTelemetry traces a 14-service Go banking backend correctly, compared against its Java twin.</p>
+          <p class="stat"><strong>14</strong> defects found, each with a root cause</p>
+          <p class="tags mono">Go · OpenTelemetry · GitHub Actions · ClickHouse</p>
+          <span class="open mono">Open case study &rarr;</span>
+        </a>
+        <a class="card" href="#work-keydb">
+          <span class="num mono">02</span>
+          <h3>KeyDB support for auto-discovery</h3>
+          <p>Taught an observability agent to find KeyDB servers and start monitoring them on its own, then rebuilt it as a Starlark recipe.</p>
+          <p class="stat"><strong>2</strong> architectures, one parity test</p>
+          <p class="tags mono">Go · Starlark · KeyDB · Linux</p>
+          <span class="open mono">Open case study &rarr;</span>
+        </a>
+        <a class="card" href="#work-replay">
+          <span class="num mono">03</span>
+          <h3>Session replay with a synced timeline</h3>
+          <p>A Grafana panel that puts a user's session replay next to everything they did, synced both ways.</p>
+          <p class="stat"><strong>1 click</strong> from an error to the exact replay frame</p>
+          <p class="tags mono">React · TypeScript · rrweb · Grafana</p>
+          <span class="open mono">Open case study &rarr;</span>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT: INSTRUMENTATION -->
+    <section class="view project" id="work-instrumentation" data-view="work-instrumentation" role="dialog" aria-modal="true">
+      <a href="#work" class="back mono">&larr; all work</a>
+      <p class="eyebrow mono">01 · Nov – Dec 2026</p>
+      <h2 class="title" data-split>Validation pipeline for Go compile-time instrumentation</h2>
+      <p class="lede">I built a CI pipeline that checks whether OpenTelemetry compile-time instrumentation traces a 14-service Go banking backend correctly, by comparing it with the Java version of the same system.</p>
+      <dl class="facts">
+        <div><dt class="mono">stack</dt><dd>Go · OpenTelemetry · GitHub Actions · ClickHouse · Kafka · Python · Bash</dd></div>
+        <div><dt class="mono">role</dt><dd>Built the pipeline, the trace-parity tool and the report automation; merged teammates' test suites into one pipeline</dd></div>
+      </dl>
+
+      <h3>The problem</h3>
+      <p>OpenTelemetry's Go compile-time instrumentation adds tracing to a service at build time, with no code changes. Before trusting it we needed to know: are the traces correct and complete, do they match the Java services' traces, and what does it cost? Checking by hand meant rebuilding, sending requests and querying ClickHouse for every release.</p>
+
+      <h3>What I built</h3>
+      <div class="pipeline mono" aria-label="Pipeline stages">
+        <span>build</span><i></i><span>deploy</span><i></i><span>traffic</span><i></i><span>validate</span><i></i><span class="split-stage"><b>perf A/B</b><b>Go vs Java parity</b></span><i></i><span class="hl">report</span>
+      </div>
+      <ul>
+        <li><strong>Build and deploy:</strong> builds the services with the instrumentation tool on a self-hosted runner, snapshots first, and rolls back if a deploy fails.</li>
+        <li><strong>Traffic and validation:</strong> runs real payment, login and account flows, then checks the spans in ClickHouse against a test catalogue: span shape, attributes, routes, status codes and redaction of sensitive data.</li>
+        <li><strong>Trace-parity tool:</strong> sends the same request to the Go and Java stacks with paired W3C trace IDs (a shared random prefix, a different suffix for each side), fetches both with one query once the span count settles, and diffs them.</li>
+        <li><strong>Performance stage:</strong> runs instrumented and plain builds under the same load.</li>
+        <li><strong>Report:</strong> assembles everything into a 15-section validation report with tracked findings.</li>
+      </ul>
+      <p>I also made the pipeline honest: stages that were blocked had been exiting successfully, and now fail loudly.</p>
+
+      <h3>Results</h3>
+      <ul>
+        <li><strong>14 defects</strong> found and documented with a root cause, including spans never marked as errors on a 5xx, sensitive values leaking through URL query strings, and lost HTTP routes (fixed and verified at 1,000-request scale).</li>
+        <li>Showed that the Java reference only traced 5 of the 14 services, which set the real limit on what parity could prove.</li>
+        <li>Turned a manual, days-long check into a pipeline that runs on every release.</li>
+      </ul>
+      <a href="#work-keydb" class="next">Next project: KeyDB support for auto-discovery &rarr;</a>
+    </section>
+
+    <!-- PROJECT: KEYDB -->
+    <section class="view project" id="work-keydb" data-view="work-keydb" role="dialog" aria-modal="true">
+      <a href="#work" class="back mono">&larr; all work</a>
+      <p class="eyebrow mono">02 · Nov 2026</p>
+      <h2 class="title" data-split>KeyDB support for auto-discovery</h2>
+      <p class="lede">I added KeyDB to an observability agent's auto-discovery system, so it finds KeyDB servers on a host and starts monitoring them with no manual setup. Then I rebuilt the same support on a new Starlark recipe architecture.</p>
+      <dl class="facts">
+        <div><dt class="mono">stack</dt><dd>Go · Starlark · KeyDB / Redis · Linux · Bash</dd></div>
+        <div><dt class="mono">role</dt><dd>Sole developer, from design through review, tests and setup scripts</dd></div>
+      </dl>
+
+      <h3>Phase 1: KeyDB support in Go</h3>
+      <p>About 1,900 lines across 13 files, from finding the process to collecting its data:</p>
+      <ul>
+        <li><strong>Discovery probes.</strong> KeyDB opens its log file, writes a line and closes it, so the path never appears in <code>/proc/&lt;pid&gt;/fd</code>. The probe asks the running server instead, within a 3-second budget, and handles wildcard binds, relative paths, auth and TLS. A second probe detects whether it is a master or a replica.</li>
+        <li><strong>Detection, normalization and fingerprinting,</strong> so the same instance keeps the same identity across restarts.</li>
+        <li><strong>Source mapping</strong> to a metrics source and a log collector, automatically.</li>
+        <li><strong>Tests,</strong> including one that proves Redis and KeyDB metadata never leak into each other.</li>
+      </ul>
+
+      <h3>Phase 2: the Starlark recipe architecture</h3>
+      <p>The team was trying a design where each technology's discovery logic is a Starlark recipe pushed to agents, so adding a technology no longer needs an agent release. I ported KeyDB to it, the second technology after the original example, and wrote a parity test proving the recipe behaves exactly like the Go version.</p>
+
+      <h3>Results</h3>
+      <ul>
+        <li>KeyDB is discovered and monitored end to end with no manual configuration.</li>
+        <li>The same feature in two architectures, with a test that proves they match.</li>
+        <li>Merged bare-metal setup and cleanup scripts for testing KeyDB on Linux.</li>
+      </ul>
+      <a href="#work-replay" class="next">Next project: Session replay with a synced timeline &rarr;</a>
+    </section>
+
+    <!-- PROJECT: REPLAY -->
+    <section class="view project" id="work-replay" data-view="work-replay" role="dialog" aria-modal="true">
+      <a href="#work" class="back mono">&larr; all work</a>
+      <p class="eyebrow mono">03 · Aug – Sep 2026</p>
+      <h2 class="title" data-split>Session replay with a synced timeline</h2>
+      <p class="lede">I built a Grafana panel that puts a user's session replay next to a timeline of what they did (clicks, API calls, errors, console logs), synced both ways.</p>
+      <dl class="facts">
+        <div><dt class="mono">stack</dt><dd>React · TypeScript · Grafana panel plugin · rrweb · ClickHouse · Jest · Playwright</dd></div>
+        <div><dt class="mono">role</dt><dd>Implemented the panel from the PRD, RFCs and design doc; checked the design audit's bugs against the code and fixed the real ones</dd></div>
+      </dl>
+
+      <h3>The problem</h3>
+      <p>Engineers debugging a bad session could watch the replay, but had no structured view of what happened and no way to jump to the moment of an error. They scrubbed the video by hand and matched it to raw telemetry.</p>
+
+      <h3>What I built</h3>
+      <ul>
+        <li><strong>Two-way sync.</strong> Click an event, say "Login API → 401", and the replay jumps to that frame. Play the replay and the timeline highlights and follows the current event.</li>
+        <li>A sync engine that maps every event to an offset in the recording, and a small state machine that switches between auto-follow and manual scrolling.</li>
+        <li>A <strong>virtualized timeline</strong> that stays fast with thousands of events, with filters, search and grouping of event bursts.</li>
+        <li>A scrubber marked with errors and rage clicks, a network panel synced to the playhead, and a session summary header.</li>
+        <li>Console events load only when needed, keeping the first load fast.</li>
+        <li>An accessibility fix for the replay player's unlabeled play, pause and fullscreen buttons.</li>
+      </ul>
+
+      <h3>Results</h3>
+      <ul>
+        <li>Diagnosing a session went from scrubbing video to <strong>one click from an event to the exact replay frame</strong>.</li>
+        <li>Of 5 bugs reported in a design audit, fixed the 2 that were real and traced the rest to upstream data issues.</li>
+        <li>17 test files covering the panel.</li>
+      </ul>
+      <a href="#work-instrumentation" class="next">Next project: Validation pipeline for Go instrumentation &rarr;</a>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="view" id="contact" data-view="contact">
+      <div class="contact-inner">
+        <h2 class="title" data-split>Let's talk</h2>
+        <p class="lede">I'm happy to hear about roles, projects or anything observability. The fastest way to reach me is email.</p>
+        <a href="mailto:nspandana10@gmail.com" class="btn">nspandana10@gmail.com</a>
+      </div>
+    </section>
+
+  </main>
+
+  <button class="close" type="button" aria-label="Close project">&times;</button>
+  <div class="curtain" aria-hidden="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
